@@ -1,0 +1,6 @@
+{
+  "name": "RFI 대응 현황 대시보드",
+  "description": "해외 기술질의(RFI) 현황을 엑셀 파일 업로드로 자동 분석하는 업무용 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
